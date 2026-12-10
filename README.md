@@ -5,6 +5,7 @@ Projeto académico de Introdução à Engenharia de Software Industrial sobre ra
 ## Estado do projeto
 
 - [Relatório Word](relatorio/TraceGlass.docx) com os capítulos 1–3 revistos.
-- Próxima etapa — modelar os casos de uso UML e preparar o primeiro percurso de rastreabilidade no Figma.
+- Diagramas de [casos de uso](diagramas/casos-de-uso.md), [classes](diagramas/classes.md) e [entidade–relação](diagramas/entidade-relacao.md).
+- Próxima etapa — preparar o primeiro percurso de rastreabilidade no Figma e traduzir o modelo entidade–relação para SQL.
 
-Os diagramas, o protótipo, os scripts SQL e os testes serão acrescentados à medida que forem desenvolvidos. O histórico de commits descreve as alterações ao projeto.
+O protótipo, os scripts SQL e os testes serão acrescentados à medida que forem desenvolvidos. O histórico de commits descreve as alterações ao projeto.
