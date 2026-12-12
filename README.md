@@ -4,8 +4,9 @@ Projeto académico de Introdução à Engenharia de Software Industrial sobre ra
 
 ## Estado do projeto
 
-- [Relatório Word](relatorio/TraceGlass.docx) com os capítulos 1–3 revistos.
+- [Relatório Word](relatorio/TraceGlass.docx) com os capítulos 1–4.
 - Diagramas de [casos de uso](diagramas/casos-de-uso.md), [classes](diagramas/classes.md) e [entidade–relação](diagramas/entidade-relacao.md).
-- Próxima etapa — preparar o primeiro percurso de rastreabilidade no Figma e traduzir o modelo entidade–relação para SQL.
+- [Protótipo no Figma Make, demonstração e validação](prototipo/README.md).
+- Próxima etapa — traduzir o modelo entidade–relação para SQL e validar os registos de clientes e expedições.
 
-O protótipo, os scripts SQL e os testes serão acrescentados à medida que forem desenvolvidos. O histórico de commits descreve as alterações ao projeto.
+Os scripts SQL e os respetivos testes serão acrescentados à medida que forem desenvolvidos. O histórico de commits descreve as alterações ao projeto.
