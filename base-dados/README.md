@@ -7,6 +7,9 @@ Scripts T-SQL para SQL Server, baseados no [modelo entidade–relação](../diag
 3. [03_rastreabilidade.sql](03_rastreabilidade.sql) — cria ou atualiza os dois procedimentos de consulta.
 4. [04_testes.sql](04_testes.sql) — verifica os resultados esperados e lança um erro SQL se algum teste falhar. Foi preparado para os dados de demonstração iniciais.
 
+5. [05_integridade.sql](05_integridade.sql) — instala as regras de integridade e o procedimento transacional de registo de expedições. Numa base existente, executar depois de instalar os procedimentos de rastreabilidade.
+6. [06_testes_integridade.sql](06_testes_integridade.sql) — verifica se a base rejeita datas inválidas, eliminações da última linha e expedições vazias. Executar com os dados de demonstração e sem transação aberta.
+
 ## Demonstração
 
 ```sql
@@ -18,6 +21,6 @@ EXEC dbo.RastrearParaTras @codigo = N'PA-PB-240618-01';
 
 O resultado esperado para o lote PVB inclui `PA-PB-240618-01` (AutoEuropa), `PA-VG-240619-02` (BMW) e `PA-PB-240619-04` («Sem expedições registadas»). Os dois primeiros têm registos de expedição associados. A existência de um registo de expedição não confirma que o cliente já recebeu o produto.
 
-O cenário reproduz os códigos principais do [protótipo](../prototipo/README.md). As quantidades de consumo são ilustrativas. Cada procedimento pesquisa uma categoria específica de lote, permitindo a unicidade do código dentro da categoria. As regras cronológicas e a existência de linhas em cada expedição são verificadas no script de testes dos dados de demonstração.
+O cenário reproduz os códigos principais do [protótipo](../prototipo/README.md). As quantidades de consumo são ilustrativas. Cada procedimento pesquisa uma categoria específica de lote, permitindo a unicidade do código dentro da categoria. A migração protege a cronologia através de triggers. Para o fluxo normal de escrita de expedições, atribuir o papel `TraceGlassOperador` ao utilizador da aplicação. Esse papel regista a expedição e os lotes, numa só transação, através de `dbo.RegistarExpedicao`, com o parâmetro `dbo.LotesExpedicao`. Contas administrativas podem inserir diretamente o cabeçalho, pelo que devem usar o procedimento para evitar expedições vazias.
 
-A sintaxe dos quatro scripts foi validada com o analisador T-SQL do SSMS. A execução no servidor está por confirmar.
+A sintaxe dos seis scripts foi validada com o analisador T-SQL do SSMS. A execução no servidor está por confirmar.
