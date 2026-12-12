@@ -32,7 +32,7 @@ As duas consultas incluem a pesquisa por categoria e código. A escolha de atrib
 
 | Consulta | Entrada de demonstração | Resultado esperado |
 |---|---|---|
-| Para trás | Produto final `PF-101` | `MP-021` e `MP-034`, com os respetivos fornecedores |
-| Para a frente | Matéria-prima `MP-021` | `PF-101`, expedido para o Cliente A, e `PF-102`, sem expedição |
+| Para trás | Produto final `PA-PB-240618-01` | `MP-VID-240618-A`, `MP-PVB-240617-B` e `MP-CER-240614-C`, com os respetivos fornecedores |
+| Para a frente | Matéria-prima `MP-PVB-240617-B` | `PA-PB-240618-01` e `PA-VG-240619-02`, com expedição registada, e `PA-PB-240619-04`, sem expedição |
 
 Se o código não existir na categoria escolhida, apresenta-se «Lote não encontrado». Um lote sem consumos tem um estado próprio. Um lote final sem expedição continua a aparecer nos resultados da consulta para a frente.

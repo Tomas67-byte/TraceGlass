@@ -4,10 +4,11 @@ Projeto académico de Introdução à Engenharia de Software Industrial sobre ra
 
 ## Estado do projeto
 
-- [Relatório Word](relatorio/TraceGlass.docx) com os capítulos 1–4.
+- [Relatório Word](relatorio/TraceGlass.docx) com a modelação, implementação, testes e conclusões.
 - Diagramas de [casos de uso](diagramas/casos-de-uso.md), [classes](diagramas/classes.md) e [entidade–relação](diagramas/entidade-relacao.md).
 - [Protótipo no Figma Make, demonstração e validação](prototipo/README.md).
 - [Base de dados SQL Server](base-dados/README.md) com esquema, dados de demonstração, procedimentos e testes.
-- Próxima etapa — executar os testes no SQL Server e validar os registos de clientes e expedições.
+- [Resultados dos testes](testes/resultados-validacao.md) executados no SQL Server e no Figma Make.
+- [Guião de apresentação](apresentacao/guiao.md).
 
 O histórico de commits descreve as alterações ao projeto.

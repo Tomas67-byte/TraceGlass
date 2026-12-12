@@ -15,7 +15,7 @@ Versão de referência no Figma Make: `3398182`. A pré-visualização está no 
 
 - **RF11** — pesquisa por categoria e código verificada na pré-visualização.
 - **RF12** — indicador «Sem expedição» observado no painel.
-- **RF06** — botões de registo de clientes e expedições presentes. O formulário de expedição abriu. A submissão completa e a persistência após recarregar ainda estão por testar.
+- **RF06** — botões de registo de clientes e expedições presentes. O formulário de expedição abriu. Foi registado um cliente fictício e criada a expedição `EXP-2024-0179`; após recarregar, ambos os registos persistiram. A rastreabilidade de `PA-LT-240619-03` mostrou a expedição com uma unidade e o estado «Preparação».
 - O Figma Make reportou a compilação e a verificação de tipos com sucesso.
 
 Os dados e as relações são de demonstração. Os códigos acima devem servir de referência para alinhar os exemplos do relatório e os testes SQL.
