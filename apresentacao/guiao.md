@@ -1,27 +1,13 @@
-# Guião de apresentação do TraceGlass
+# Guião de apresentação — cerca de cinco minutos
 
-## Problema e objetivo
+Abrir o [relatório Word](../relatorio/TraceGlass.docx) na secção 5.3. As figuras são o apoio visual da apresentação. O [protótipo](../prototipo/README.md) fica disponível para exploração posterior.
 
-Explicar como uma anomalia num lote recebido pode afetar vários produtos finais. O TraceGlass permite identificar fornecedores, lotes finais e destinos a partir das relações entre receção, consumo, produção e expedição.
+| Tempo aproximado | O que explicar |
+|---|---|
+| 0:00–0:45 | **Problema.** Explicar por que é importante saber onde foi utilizado um lote de matéria-prima e quais os produtos e destinos associados. |
+| 0:45–2:00 | **Organização do TraceGlass.** Usar as figuras do painel, dos lotes recebidos, da produção e dos produtos acabados. Mostrar de onde vêm os dados e como se ligam. |
+| 2:00–3:30 | **Cenário PVB.** Na Figura 9, explicar como um lote de PVB fica ligado às ordens, aos lotes de produto acabado e às expedições. À frente, o sistema identifica lotes e destinos. Para trás, identifica materiais e fornecedores. O lote `PA-PB-240619-04` aparece entre os produtos afetados mesmo sem expedição. |
+| 3:30–4:20 | **Implementação e testes.** Referir as oito tabelas e os dois procedimentos de rastreabilidade. Os testes SQL passaram e o registo de cliente e expedição persistiu no Figma após recarregar. |
+| 4:20–5:00 | **Conclusão.** Resumir a utilidade do projeto para investigar um problema de qualidade. O protótipo usa dados de demonstração e a base SQL foi validada separadamente. |
 
-## Demonstração no Figma
-
-1. Abrir o painel e selecionar **Analisar impacto** no alerta do PVB.
-2. Mostrar `MP-PVB-240617-B` a chegar a três lotes finais. Destacar `PA-PB-240619-04`, que tem impacto identificado e ainda não tem expedição.
-3. Escolher **Produto final** e pesquisar `PA-PB-240618-01`. Mostrar a ordem `OP-2024-0642`, os três lotes de matérias-primas e os respetivos fornecedores.
-4. Se houver tempo, mostrar a expedição fictícia de teste no navegador em que foi criada. O estado «Preparação» é diferente de uma entrega concluída.
-
-## Demonstração no SSMS
-
-```sql
-USE TraceGlass;
-GO
-EXEC dbo.RastrearParaFrente @codigo = N'MP-PVB-240617-B';
-EXEC dbo.RastrearParaTras @codigo = N'PA-PB-240618-01';
-```
-
-Na consulta para a frente, mostrar os lotes ligados à AutoEuropa e à BMW, e o lote sem expedição. Explicar que o SQL confirma a existência do registo de expedição, enquanto o Figma mostra o estado logístico. Remeter para os [resultados dos testes](../testes/resultados-validacao.md).
-
-## Conclusão
-
-Relacionar a demonstração com o objetivo do trabalho. O modelo mantém a origem e o destino consultáveis nos dois sentidos. O Figma usa armazenamento local e a base SQL foi validada separadamente.
+Para perguntas, consultar os [resultados dos testes](../testes/resultados-validacao.md) ou o [exemplo de consultas SQL](../base-dados/README.md#demonstração).
