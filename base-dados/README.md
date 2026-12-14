@@ -24,3 +24,7 @@ O resultado esperado para o lote PVB inclui `PA-PB-240618-01` (AutoEuropa), `PA-
 O cenário reproduz os códigos principais do [protótipo](../prototipo/README.md). As quantidades de consumo são ilustrativas. Cada procedimento pesquisa uma categoria específica de lote, permitindo a unicidade do código dentro da categoria. A migração protege a cronologia através de triggers. Para o fluxo normal de escrita de expedições, atribuir o papel `TraceGlassOperador` ao utilizador da aplicação. Esse papel regista a expedição e os lotes, numa só transação, através de `dbo.RegistarExpedicao`, com o parâmetro `dbo.LotesExpedicao`. Contas administrativas podem inserir diretamente o cabeçalho, pelo que devem usar o procedimento para evitar expedições vazias.
 
 A sintaxe dos seis scripts foi validada com o analisador T-SQL do SSMS. Os seis scripts foram executados com sucesso no SQL Server Express através do SSMS em 12 de dezembro de 2026. Consultar os [resultados da validação](../testes/resultados-validacao.md).
+
+## Trabalho futuro
+
+Os seis scripts SQL não incluem o registo de inspeções e calibrações. Os [três testes propostos](../testes/resultados-validacao.md#testes-propostos) na secção 6.3 do relatório ficam por executar.

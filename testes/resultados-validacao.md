@@ -12,3 +12,15 @@ Validação em 12 de dezembro de 2026.
 | Criação de cliente e expedição, persistência após recarregar e consulta do destino | Pré-visualização do Figma Make, versão `3398182` | A expedição `EXP-2024-0179` manteve-se disponível e apareceu na rastreabilidade de `PA-LT-240619-03`, com uma unidade e o estado «Preparação». |
 
 A expedição de teste do Figma ficou no armazenamento local do navegador usado na validação. Essa expedição é distinta dos dados de demonstração iniciais do SQL.
+
+## Testes propostos
+
+**Estado em 14 de dezembro de 2026 — por executar.** A secção 6.3 do relatório propõe três testes para uma versão futura do TraceGlass. Os testes incidem sobre o registo e a consulta de informação. Não foram realizados ensaios físicos nem calibrações.
+
+| Caso | Ação com dados fictícios | Resultado esperado |
+|---|---|---|
+| TQ01 — Inspeção do vidro | Registar uma inspeção visual no lote de produto acabado `PA-PB-240618-01` e voltar a abrir a ficha do lote. | A ficha apresenta o tipo de inspeção, a data, o responsável e o resultado. |
+| TQ02 — Calibração, quando aplicável | Associar um registo de calibração ao vidro ou à intervenção correspondente e consultar o respetivo histórico. | O registo identifica a data, o responsável, a referência do equipamento ou sistema e o resultado. |
+| TQ03 — Não conformidade | Registar uma não conformidade no lote de película `MP-PVB-240617-B` e consultar os produtos e as expedições associados. | A consulta identifica os três lotes potencialmente afetados e as expedições dos dois já expedidos. O lote `PA-PB-240619-04` continua visível com a indicação «Sem expedição». |
+
+A consulta de rastreabilidade do exemplo PVB já foi verificada. Em TQ03 fica por testar o percurso completo a partir do registo de uma não conformidade.

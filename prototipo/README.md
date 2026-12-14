@@ -19,3 +19,7 @@ Versão de referência no Figma Make: `3398182`. A pré-visualização está no 
 - O Figma Make reportou a compilação e a verificação de tipos com sucesso.
 
 Os dados e as relações são de demonstração. Os códigos acima devem servir de referência para alinhar os exemplos do relatório e os testes SQL.
+
+## Trabalho futuro
+
+A validação desta versão do Figma não abrange o registo de inspeções e calibrações. Os [três testes propostos](../testes/resultados-validacao.md#testes-propostos) na secção 6.3 do relatório ficam por executar.
